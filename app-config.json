@@ -1,7 +1,7 @@
 {
   "app_download_url": "https://aqb-beta.vercel.app/",
   "latest_version": "1.4.0",
-  "force_update": false,
+  "force_update": true,
   "chat_url": "https://akademi-chat.lovable.app/",
   "competitions_url": "https://auto-id-auth.lovable.app",
   "ninth_featured_url": "https://ahm-0.github.io/aqb_9/docs/",
